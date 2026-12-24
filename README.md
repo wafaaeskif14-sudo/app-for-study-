@@ -1,1 +1,1 @@
-# app-for-study-
+# Mika ai
